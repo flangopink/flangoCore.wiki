@@ -25,3 +25,9 @@
 # Stats
 
 * [VerbCooldownFactor](../wiki/VerbCooldownFactor)
+
+
+
+# Shared Classes
+
+* [FleckProps](../wiki/FleckProps)

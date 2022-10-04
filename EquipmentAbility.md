@@ -59,10 +59,10 @@ This class is for creating custom abilities that depend on having a weapon/appar
     </li> 
 </modExtensions>
 ```
-### HediffDefs — `HediffCompProperties_Ability` 
+### HediffDefs — `HediffCompProperties_AbilityGiver` 
 ```xml
 <comps>
-    <li Class="flangoCore.HediffCompProperties_Ability">
+    <li Class="flangoCore.HediffCompProperties_AbilityGiver">
         <abilities>
 	      <li>fc_Ability_Rocket</li>
 	</abilities>

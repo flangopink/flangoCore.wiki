@@ -9,8 +9,8 @@ Inventory: &nbsp; ![image](https://user-images.githubusercontent.com/48758448/19
 Verb: &nbsp; ![image](https://user-images.githubusercontent.com/48758448/193902286-9ad94cd3-5da6-4892-9ff2-d4b00cfa8c10.png)
 
 ***
-## XML Node: ThingDef/modExtensions/li
 ## Type: ModExtension
+## XML Node: ThingDef/modExtensions/li
 ***
 
 ### Example:

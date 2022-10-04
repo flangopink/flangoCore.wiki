@@ -1,4 +1,4 @@
-Allows other classes to emit customizable flecks.
+Used by other classes to emit customizable flecks.
 
 ```xml
 <fleckDef>Test_Sparks</fleckDef>

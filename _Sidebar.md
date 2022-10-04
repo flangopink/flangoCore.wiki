@@ -34,7 +34,7 @@
 
 # Vanilla Expanded
 
-* [ItemProcessor Hoppers Dehardcoded](../wiki/ItemProcessorPatch)
+* [ItemProcessor Hoppers Dehardcoded](../wiki/ItemProcessorCustomHoppers)
 
 ***
 

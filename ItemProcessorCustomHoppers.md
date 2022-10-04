@@ -1,8 +1,6 @@
 ## ×× Custom hoppers for ItemProcessors ××
 `ModExt_AcceptedHoppers` allows you to add your own thingDefs that will serve as input for an ItemProcessor building.
 
-`Patch_Building_ItemProcessor_CheckTheHoppers` is a patch that slightly modifies how ItemProcessors check for hoppers. 
-
 If there is no `ModExt_AcceptedHoppers` modExtension in the ItemProcessor building def, it will default to VE's hardcoded variant - Vanilla Hopper / VFEM_HeavyHopper.
 
 ***

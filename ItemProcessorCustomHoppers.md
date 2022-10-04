@@ -4,8 +4,8 @@
 If there is no `ModExt_AcceptedHoppers` modExtension in the ItemProcessor building def, it will default to VE's hardcoded variant - Vanilla Hopper / VFEM_HeavyHopper.
 
 ***
-## XML Node: ThingDef/modExtensions/li<br/>
 ## Type: ModExtension
+## XML Node: ThingDef/modExtensions/li
 ***
 
 ### Example:

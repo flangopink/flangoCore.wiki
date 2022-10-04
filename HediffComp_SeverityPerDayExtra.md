@@ -5,7 +5,7 @@ Works like a regular `HediffComp_SeverityPerDay`, but with more customizability 
 
 ### Settings:
 * `<severityPerDay>` - Vanilla `severityPerDay`.
-* `<timeFormat>` - Time format for hediff duration. `Seconds`, `Minutes`, `Hours`, `RealSeconds`, etc (Default: `Hours`).
+* `<timeFormat>` - Time format for hediff duration. Seconds, Minutes, Hours, RealSeconds, etc (Default: Hours).
 * `<updateInterval>` - How frequently should the duration text update in ticks. 6 = 0.1 sec, 60 = 1 sec, etc (Default: 200).
 * `<decimalPlaces>` - Show more than just (0h) (Default: -1 = "0.0").
 * `<onlyShowInInfo>` - Only show in info popup.

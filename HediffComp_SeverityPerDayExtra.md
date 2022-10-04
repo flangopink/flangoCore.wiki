@@ -1,4 +1,4 @@
-## ×× Hediffs with extra time options ××
+## ×× Hediffs with extra time display settings ××
 Works like a regular `HediffComp_SeverityPerDay`, but with more customizability for displaying duration of hediffs.
 
 ![Preview](https://user-images.githubusercontent.com/48758448/193882295-a8508bce-a103-403c-a07e-bd0c9146d4ca.gif)

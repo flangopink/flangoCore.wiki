@@ -1,6 +1,6 @@
 ## ×× Equipment/Hediffs with abilities ××
-
-A class for custom abilities that depend on having a weapon/apparel/hediff equipped.
+An updated and optimised version of EquipmentAbiliy from [Ogliss's AbilitiesExtended](https://github.com/Ogliss/OgsTools/wiki/AbilitiesExtended).
+This class is for creating custom abilities that depend on having a weapon/apparel/hediff equipped.
 ***
 ## XML Node: AbilityDef/`abilityClass`
 ## Type: Class

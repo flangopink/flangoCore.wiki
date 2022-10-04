@@ -3,7 +3,7 @@
 A multiplier that changes the duration of weapon cooldown (pause after a shot/hit).
 
 ```diff
-- Very laggy until fixed. Disabled in the settings by default.
+- Very laggy until fixed. Patch disabled in the settings by default.
 ```
 
 ***

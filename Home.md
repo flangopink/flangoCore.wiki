@@ -1,6 +1,6 @@
 # Welcome to the flangoCore wiki!
 
-<img src="https://user-images.githubusercontent.com/48758448/193904903-573e6c1e-e9e1-4717-8f47-5832c2d2d6f4.png" height="325" width="576">
+<img src="https://user-images.githubusercontent.com/48758448/193904903-573e6c1e-e9e1-4717-8f47-5832c2d2d6f4.png" height="217" width="384">
 
 Coming next: totally not copy-pasted description from VEF wiki! I'll change it later, maybe.
 

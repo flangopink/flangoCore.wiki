@@ -1,4 +1,4 @@
-## ×× Custom items descriptions in verbs and inventory ××
+## ×× Custom item descriptions in verbs and inventory ××
 
 Allows for making separate descriptions for verb and inventory info popups.
 

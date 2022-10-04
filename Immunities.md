@@ -1,6 +1,12 @@
-## DamageDef and HediffDef immunities
+## ×× DamageDef and HediffDef immunities ××
 
-Comps adding damage/hediff immunities to pawns, with an option to toggle text motes:
+Comps granting damage/hediff immunities to pawns, with an option to toggle text motes:
+
+***
+## XML Node: ThingDef/comps/li
+## Type: Comp
+***
+
 ```xml
 <comps>
   <li Class="flangoCore.CompProperties_DamageImmunities">

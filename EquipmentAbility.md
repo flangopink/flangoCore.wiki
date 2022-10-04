@@ -3,8 +3,8 @@ An updated and optimised version of EquipmentAbiliy from [Ogliss's AbilitiesExte
 
 This class is for creating custom abilities that depend on having a weapon/apparel/hediff equipped.
 ***
-## XML Node: AbilityDef/`abilityClass`
 ## Type: Class
+## XML Node: AbilityDef/`abilityClass`
 ***
 
 ### Example:

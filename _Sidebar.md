@@ -11,7 +11,6 @@
 # Buildings
 
 * [Building_FlickableTexture](../wiki/Building_FlickableTexture)
-...
 
 # Equipment
 

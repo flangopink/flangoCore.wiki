@@ -10,7 +10,7 @@
 
 # Buildings
 
-* [FlickableTextureBuilding (#)](../wiki/FlickableTextureBuilding)
+* [Building_FlickableTexture](../wiki/Building_FlickableTexture)
 ...
 
 # Equipment

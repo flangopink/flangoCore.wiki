@@ -47,7 +47,7 @@ A class for custom abilities that depend on having a weapon/apparel/hediff equip
 </AbilityDef>
 ```
 ***
-## How to give an ability to a pawn:
+## How to give abilities to a pawn:
 ### ThingDefs — `ModExt_AbilityGiver` 
 ```xml
 <modExtensions>

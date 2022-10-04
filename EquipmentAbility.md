@@ -58,10 +58,10 @@ A class for custom abilities that depend on having a weapon/apparel/hediff equip
     </li> 
 </modExtensions>
 ```
-### HediffDefs — `HediffComp_Ability` 
+### HediffDefs — `HediffCompProperties_Ability` 
 ```xml
 <comps>
-    <li Class="flangoCore.HediffComp_Ability">
+    <li Class="flangoCore.HediffCompProperties_Ability">
         <abilities>
 	      <li>fc_Ability_Rocket</li>
 	</abilities>

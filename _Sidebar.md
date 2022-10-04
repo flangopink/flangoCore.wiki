@@ -26,6 +26,9 @@
 
 * [VerbCooldownFactor](../wiki/VerbCooldownFactor)
 
+# Vanilla Expanded
+
+* [ItemProcessor Hoppers Dehardcoded](../wiki/ItemProcessorPatch)
 
 
 # Shared Classes

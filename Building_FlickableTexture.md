@@ -8,8 +8,8 @@ To make it actually work, change the `thingClass` to `flangoCore.Building_Flicka
 ![image](https://user-images.githubusercontent.com/48758448/193842639-5e293d92-2957-4aaf-9ce7-2fbcdc452f47.png) <sup>(Credits to Sovereign for these cool textures.)</sup>
 
 ***
-## XML Node: ThingDef/`thingClass`
 ## Type: Class
+## XML Node: ThingDef/`thingClass`
 ***
 
 ### Example:

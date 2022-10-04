@@ -2,7 +2,7 @@
 * [Source](..)
 # Abilities
 
-* [EquipmentAbility (#)](../wiki/EquipmentAbility)
+* [EquipmentAbility](../wiki/EquipmentAbility)
 * [TransformThing (#)](../wiki/TransformThing)
 
 # Buildings

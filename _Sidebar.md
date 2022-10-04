@@ -18,7 +18,7 @@
 
 # Hediffs
 
-...
+* [HediffComp_SeverityPerDayExtra](../wiki/HediffComp_SeverityPerDayExtra)
 
 # Pawn behaviors
 

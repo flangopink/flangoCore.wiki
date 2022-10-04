@@ -20,6 +20,10 @@
 
 * [HediffComp_SeverityPerDayExtra](../wiki/HediffComp_SeverityPerDayExtra)
 
+# Items
+
+* [Custom Descriptions](../wiki/CustomDescriptions)
+
 # Pawn behaviors
 
 * [Immunities](../wiki/Immunities)

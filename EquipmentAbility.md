@@ -1,0 +1,70 @@
+***
+## XML Node: AbilityDef/`abilityClass`
+***
+## Type: Class
+***
+
+A class for custom abilities that depend on having a weapon/apparel/hediff equipped.
+
+### Example:
+```xml
+<AbilityDef>  
+    <defName>fc_Ability_Rocket</defName>
+    <label>rocket launcher</label>
+    <description>Shoot a rocket from a wrist-mounted rocket launcher.</description>
+    <iconPath>UI/Ability_RocketLauncher</iconPath>
+    <abilityClass>flangoCore.EquipmentAbility</abilityClass>
+    <displayGizmoWhileUndrafted>False</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+    <groupDef>fc_Abilities</groupDef> <!-- Name of an AbilityGroupDef with cooldown -->
+    <hotKey>fc_Keybind_Ability</hotKey> <!-- Name of KeyBindingDef -->
+    <uiOrder>10</uiOrder>
+    <warmupStartSound>Interact_Rifle</warmupStartSound>
+    <verbProperties>
+        <verbClass>flangoCore.Verb_ShootEquipment</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <soundCast>RocketLaunch</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>7</muzzleFlashScale>
+        <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+        <defaultProjectile>fc_Bullet_Rocket</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>8.9</range>
+        <forcedMissRadius>2.9</forcedMissRadius>
+        <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <violent>true</violent>
+    </verbProperties>
+    <comps>
+        <li Class="CompProperties_EffectWithDest">
+            <compClass>flangoCore.CompAbilityEffect_Shoot</compClass>
+            <goodwillImpact>0</goodwillImpact>
+            <screenShakeIntensity>0</screenShakeIntensity>
+            <clamorRadius>0</clamorRadius>
+        </li>
+    </comps>
+</AbilityDef>
+```
+***
+## How to give an ability to a pawn:
+### ThingDefs — `ModExt_AbilityGiver` 
+```xml
+<modExtensions>
+    <li Class="flangoCore.ModExt_AbilityGiver">
+        <abilities>
+	      <li>fc_Ability_Rocket</li>
+	</abilities>
+    </li> 
+</modExtensions>
+```
+### HediffDefs — `HediffComp_Ability` 
+```xml
+<comps>
+    <li Class="flangoCore.HediffComp_Ability">
+        <abilities>
+	      <li>fc_Ability_Rocket</li>
+	</abilities>
+    </li> 
+</comps>
+```

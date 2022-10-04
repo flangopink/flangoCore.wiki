@@ -5,8 +5,8 @@ Comps granting damage/hediff immunities to pawns, with an option to toggle text 
 ![vgy.me](https://i.vgy.me/OAdhxN.gif)
 
 ***
-## XML Node: ThingDef/comps/li
 ## Type: Comp
+## XML Node: ThingDef/comps/li
 ***
 
 ```xml

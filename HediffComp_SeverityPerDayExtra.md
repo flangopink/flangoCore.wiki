@@ -28,8 +28,8 @@ public enum TimeFormat
 ```
 
 ***
-## XML Node: HediffDef/comps/li
 ## Type: Comp
+## XML Node: HediffDef/comps/li
 ***
 
 ### Example:

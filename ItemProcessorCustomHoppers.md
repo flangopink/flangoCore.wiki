@@ -5,7 +5,7 @@ If there is no `ModExt_AcceptedHoppers` modExtension in the ItemProcessor buildi
 
 ***
 ## XML Node: ThingDef/modExtensions/li<br/>
-## Type: Patch / ModExtension
+## Type: ModExtension
 ***
 
 ### Example:

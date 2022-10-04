@@ -1,10 +1,10 @@
-***
-## XML Node: AbilityDef/`abilityClass`
-***
-## Type: Class
-***
+## ×× Equipment/Hediffs with abilities ××
 
 A class for custom abilities that depend on having a weapon/apparel/hediff equipped.
+***
+## XML Node: AbilityDef/`abilityClass`
+## Type: Class
+***
 
 ### Example:
 ```xml

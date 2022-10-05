@@ -4,7 +4,7 @@ Same as the regular MoteEmitter, but with configurable optional comp checks and 
 
 Vanilla vs flangoCore performance impact comparison:<br/>
 ![Bad](https://user-images.githubusercontent.com/48758448/194160170-9b6b2ba7-1c05-4f3d-93cc-ac94c81db34a.png)
-![Good](https://user-images.githubusercontent.com/48758448/194161691-91abf432-9d68-4ad9-aeaf-39211bbae38b.png)
+![Good](https://user-images.githubusercontent.com/48758448/194162259-38af9add-b7a0-4f73-a491-40f87d0d512a.png)
 
 
 ***

@@ -11,7 +11,10 @@
 # Buildings
 
 * [Building_FlickableTexture](../wiki/Building_FlickableTexture)
-* [CompGiveHediffSeverityExtended](../wiki/CompGiveHediffSeverityExtended)
+
+# Comps
+
+* [MoteEmitterOptimized](../wiki/MoteEmitterOptimized)
 
 # Equipment
 

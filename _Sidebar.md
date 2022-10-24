@@ -36,6 +36,11 @@
 
 * [Immunities](../wiki/Immunities)
 
+# [Skill Trees](../wiki/SkillTrees)
+
+* [SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
+* [SkillDef](../wiki/SkillTrees#SkillDef)
+
 # Stats
 
 * [VerbCooldownFactor](../wiki/VerbCooldownFactor)

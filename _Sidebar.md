@@ -18,7 +18,11 @@
 
 # Equipment
 
-...
+* [Verb_ShootShotgun](../wiki/Verb_ShootShotgun)
+  * [ModExt_ShotgunSpread](../wiki/Verb_ShootShotgun#ModExt_ShotgunSpread)
+
+* [Verb_ShootBeamBurst](../wiki/Verb_ShootBeamBurst)
+  * [ModExt_BeamExtension](../wiki/Verb_ShootBeamBurst#ModExt_BeamExtension)
 
 # Hediffs
 

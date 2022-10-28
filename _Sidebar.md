@@ -10,7 +10,7 @@
 
 # Buildings
 
-* [$Building_FlickableTexture](../wiki/Building_FlickableTexture)
+* [ModExt_FlickableTexture](../wiki/ModExt_FlickableTexture)
 
 # Comps
 
@@ -57,6 +57,6 @@
 
 ***
 
-# [#Patches](../wiki/Patches)
+# [Patches](../wiki/Patches)
 
 ***

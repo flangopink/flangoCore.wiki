@@ -1,5 +1,9 @@
 # ××Patches added by flangoCore××
 ***
+## Patch_CompFlickable_DoFlick
+
+Swaps on/off textures of a thing when `CompFlickable` and `ModExt_FlickableTexture` are present in the ThingDef.
+***
 ## Patch_Pawn_ApparelTracker_NotifyApparelAdded
 
 Adds an ability upon equipping apparel that has a ModExt_AbilityGiver and adds this apparel to sources tracking list.
@@ -24,11 +28,6 @@ Rotates projectiles if CompProjectileVFX is present.
 ## Patch_Thing_TakeDamage_CustomizableProjectiles
 
 Multiplies damage to a pawn of defined race in ModExt_ExtraDamageToRace.
-***
-## Patch_get_ArmorPenetration_RandomAP
-
-NEEDS REWORKING FOR 1.4
-Random armor penetration for chances defined in ThingDef_RandomAPBullet.
 ***
 ## Patch_Projectile_ImpactSomething_Deflect
 

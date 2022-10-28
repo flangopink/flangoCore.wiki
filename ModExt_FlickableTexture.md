@@ -1,4 +1,4 @@
-## ×× Building with flickable texture ××
+## ×× Buildings with flickable textures ××
 
 Makes a building with this modExtension change its texture when flicked on/off.
 

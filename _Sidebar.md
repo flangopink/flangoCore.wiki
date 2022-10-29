@@ -47,7 +47,7 @@
 
 # Vanilla Expanded
 
-* [ItemProcessor Hoppers Dehardcoded](../wiki/ItemProcessorCustomHoppers)
+* [ItemProcessor Hoppers Dehardcoded](../wiki/ModExt_AcceptedHoppers)
 
 ***
 

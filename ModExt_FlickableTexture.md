@@ -8,7 +8,7 @@ A building must have a `CompProperties_Flickable` for swapping to work and a cou
 ![image](https://user-images.githubusercontent.com/48758448/193842639-5e293d92-2957-4aaf-9ce7-2fbcdc452f47.png) <sup>(Credits to Sovereign for these cool textures.)</sup>
 
 ***
-## Type: Mod Extension
+## Type: ModExtension
 ## XML Node: ThingDef/`modExtension`
 ***
 

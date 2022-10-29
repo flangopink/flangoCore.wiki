@@ -40,13 +40,13 @@
     * [Hediffs](../wiki/Projectile_RandomEffect#Hediffs)
     * [Extra damage, etc](../wiki/Projectile_RandomEffect#Extra-damage)
 
+### Items
+
+* [Custom Descriptions](../wiki/CustomDescriptions)
+
 # Hediffs
 
 * [HediffComp_SeverityPerDayExtra](../wiki/HediffComp_SeverityPerDayExtra)
-
-# Items
-
-* [Custom Descriptions](../wiki/CustomDescriptions)
 
 # Pawn behaviors
 

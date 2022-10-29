@@ -10,12 +10,14 @@
 * [#TransformThing](../wiki/TransformThing)
 
 ### Ability Givers
+
 * [#Ability Givers](../wiki/AbilityGivers)
   * [#CompInitialAbilities](../wiki/AbilityGivers#CompInitialAbilities)
   * [#ModExt_AbilityGiver](../wiki/AbilityGivers#ModExt_AbilityGiver)
   * [#HediffComp_AbilityGiver](../wiki/AbilityGivers#HediffComp_AbilityGiver)
 
 ### Equipment Abilities
+
 * [EquipmentAbility](../wiki/EquipmentAbility)
   * [#Verbs](../wiki/EquipmentAbility#Verbs)
     * [#Verb_ShootEquipment](../wiki/EquipmentAbility#Verb_ShootEquipment)
@@ -42,6 +44,7 @@
 
 # Equipment
 ### Weapons
+
 * [Verb_ShootShotgun](../wiki/Verb_ShootShotgun)
   * [ModExt_ShotgunSpread](../wiki/Verb_ShootShotgun#ModExt_ShotgunSpread)
 

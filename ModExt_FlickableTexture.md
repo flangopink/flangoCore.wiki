@@ -9,7 +9,7 @@ A building must have a `CompProperties_Flickable` for swapping to work and a cou
 
 ***
 ## Type: ModExtension
-## XML Node: ThingDef/modExtensions/`li`
+## XML Node: ThingDef/modExtensions/li
 ***
 
 ### Example:

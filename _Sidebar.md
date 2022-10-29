@@ -17,14 +17,18 @@
 * [MoteEmitterOptimized](../wiki/MoteEmitterOptimized)
 
 # Equipment
-## Weapons
+### Weapons
 * [Verb_ShootShotgun](../wiki/Verb_ShootShotgun)
   * [ModExt_ShotgunSpread](../wiki/Verb_ShootShotgun#ModExt_ShotgunSpread)
 
 * [#Verb_ShootBeamBurst](../wiki/Verb_ShootBeamBurst)
   * [#ModExt_BeamExtension](../wiki/Verb_ShootBeamBurst#ModExt_BeamExtension)
 
-## Projectiles
+* [#ModExt_ArmorShredding](../wiki/ModExt_ArmorShredding)
+
+* [#ModExt_ExtraDamageToRace](../wiki/ModExt_ExtraDamageToRace)
+
+### Projectiles
 * [CompProjectileVFX](../wiki/CompProjectileVFX)
 
 * [Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)

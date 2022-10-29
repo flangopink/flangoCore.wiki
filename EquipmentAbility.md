@@ -14,7 +14,7 @@ This class is needed for creating custom abilities that depend on having a weapo
     <label>rocket launcher</label>
     <description>Shoot a rocket from a wrist-mounted rocket launcher.</description>
     <iconPath>UI/Ability_RocketLauncher</iconPath>
-    <abilityClass>flangoCore.EquipmentAbility</abilityClass>
+    <abilityClass>flangoCore.EquipmentAbility</abilityClass> <!-- Equipment ability class -->
     <displayGizmoWhileUndrafted>False</displayGizmoWhileUndrafted>
     <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
     <groupDef>fc_Abilities</groupDef> <!-- Name of an AbilityGroupDef with cooldown -->
@@ -22,7 +22,7 @@ This class is needed for creating custom abilities that depend on having a weapo
     <uiOrder>10</uiOrder>
     <warmupStartSound>Interact_Rifle</warmupStartSound>
     <verbProperties>
-        <verbClass>flangoCore.Verb_ShootEquipment</verbClass>
+        <verbClass>flangoCore.Verb_ShootEquipment</verbClass> <!-- Ability acts like a ranged weapon -->
         <hasStandardCommand>true</hasStandardCommand>
         <soundCast>RocketLaunch</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
@@ -39,7 +39,7 @@ This class is needed for creating custom abilities that depend on having a weapo
     </verbProperties>
     <comps>
         <li Class="CompProperties_EffectWithDest">
-            <compClass>flangoCore.CompAbilityEffect_Shoot</compClass>
+            <compClass>flangoCore.CompAbilityEffect_Shoot</compClass> <!-- Ability acts like a ranged weapon -->
             <goodwillImpact>0</goodwillImpact>
             <screenShakeIntensity>0</screenShakeIntensity>
             <clamorRadius>0</clamorRadius>

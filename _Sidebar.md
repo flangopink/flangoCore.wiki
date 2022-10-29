@@ -5,10 +5,34 @@
 
 # Abilities
 
-* [EquipmentAbility](../wiki/EquipmentAbility)
+### General
+
 * [#TransformThing](../wiki/TransformThing)
 
+### Ability Givers
+* [#Ability Givers](../wiki/AbilityGivers)
+  * [#CompInitialAbilities](../wiki/AbilityGivers#CompInitialAbilities)
+  * [#ModExt_AbilityGiver](../wiki/AbilityGivers#ModExt_AbilityGiver)
+  * [#HediffComp_AbilityGiver](../wiki/AbilityGivers#HediffComp_AbilityGiver)
+
+### Equipment Abilities
+* [EquipmentAbility](../wiki/EquipmentAbility)
+  * [#Verbs](../wiki/EquipmentAbility#Verbs)
+    * [#Verb_ShootEquipment](../wiki/EquipmentAbility#Verb_ShootEquipment)
+    * [#Verb_EquipmentLaunchProjectile](../wiki/EquipmentAbility#Verb_EquipmentLaunchProjectile)
+    * [#Verb_UseEquipmentAbility](../wiki/EquipmentAbility#Verb_UseEquipmentAbility)
+  * [#CompAbilityEffects](../wiki/EquipmentAbility#CompAbilityEffects)
+    * [#CompAbilityEffect_Shoot](../wiki/EquipmentAbility#CompAbilityEffect_Shoot)
+    * [#CompAbilityEffect_Dash](../wiki/EquipmentAbility#CompAbilityEffect_Dash)
+
+### Skill Trees
+
+* [#SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
+* [#SkillDef](../wiki/SkillTrees#SkillDef)
+
 # Buildings
+
+* [#Building_MassGrave](../wiki/Building_MassGrave)
 
 * [ModExt_FlickableTexture](../wiki/ModExt_FlickableTexture)
 
@@ -29,16 +53,16 @@
 * [#ModExt_ExtraDamageToRace](../wiki/ModExt_ExtraDamageToRace)
 
 ### Projectiles
-* [CompProjectileVFX](../wiki/CompProjectileVFX)
+* [#CompProjectileVFX](../wiki/CompProjectileVFX)
 
-* [Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)
-  * [ModExt_ProjectileExplosiveShaped](../wiki/Projectile_ExplosiveShaped#ModExt_ProjectileExplosiveShaped)
+* [#Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)
+  * [#ModExt_ProjectileExplosiveShaped](../wiki/Projectile_ExplosiveShaped#ModExt_ProjectileExplosiveShaped)
 
-* [Projectile_RandomEffect](../wiki/Projectile_RandomEffect)
-  * [ModExt_ProjectileRandomEffect](../wiki/Projectile_RandomEffect#ModExt_ProjectileRandomEffect)
-    * [Armor Penetration](../wiki/Projectile_RandomEffect#Armor-Penetration)
-    * [Hediffs](../wiki/Projectile_RandomEffect#Hediffs)
-    * [Extra damage, etc](../wiki/Projectile_RandomEffect#Extra-damage)
+* [#Projectile_RandomEffect](../wiki/Projectile_RandomEffect)
+  * [#ModExt_ProjectileRandomEffect](../wiki/Projectile_RandomEffect#ModExt_ProjectileRandomEffect)
+    * [#Armor Penetration](../wiki/Projectile_RandomEffect#Armor-Penetration)
+    * [#Hediffs](../wiki/Projectile_RandomEffect#Hediffs)
+    * [#Extra damage, etc](../wiki/Projectile_RandomEffect#Extra-damage)
 
 ### Items
 
@@ -46,18 +70,27 @@
 
 # Hediffs
 
+* [#HediffComp_Combos](../wiki/HediffComp_Combos)
+
+* [#HediffComp_DamageOverTime](../wiki/HediffComp_DamageOverTime)
+
+* [#HediffComp_HealOverTime](../wiki/HediffComp_HealOverTime)
+
+* [#HediffComp_HediffOverTime](../wiki/HediffComp_HediffOverTime)
+
 * [HediffComp_SeverityPerDayExtra](../wiki/HediffComp_SeverityPerDayExtra)
+
+* [#HediffComp_Stun](../wiki/HediffComp_Stun)
+
+* [#HediffComp_VFX](../wiki/HediffComp_VFX)
 
 # Pawn behaviors
 
 * [Immunities](../wiki/Immunities)
 
-# [#Skill Trees](../wiki/SkillTrees)
-
-* [#SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
-* [#SkillDef](../wiki/SkillTrees#SkillDef)
-
 # Stats
+
+* [#RangedDodgeChance](../wiki/RangedDodgeChance)
 
 * [VerbCooldownFactor](../wiki/VerbCooldownFactor)
 

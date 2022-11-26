@@ -106,6 +106,7 @@
 # Shared Classes
 
 * [FleckProps](../wiki/FleckProps)
+* [#Utils](../wiki/Utils)
 
 ***
 

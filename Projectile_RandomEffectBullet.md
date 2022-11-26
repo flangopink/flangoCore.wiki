@@ -137,7 +137,7 @@ These projectiles can have following effects based on chance:
                 <li>
                     <hediff>Test_SlowDown_I</hediff>
                     <chance>0.75</chance>
-                    <severity>1</severity> <!-- If the hediff doesn't have any severity or stages, use any number -->
+                    <severity>1</severity> <!-- Doesn't matter if there is no severity or stages -->
                 </li>
                 <li>
 		    <hediff>Test_SlowDown_II</hediff>

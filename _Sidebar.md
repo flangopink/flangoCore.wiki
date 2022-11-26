@@ -1,6 +1,8 @@
 # [Home](../wiki)
 * [Source](..)
 
+***
+
 ### --== XML ==--
 
 # Abilities
@@ -101,6 +103,8 @@
 
 * [ItemProcessor Hoppers Dehardcoded](../wiki/ModExt_AcceptedHoppers)
 
+***
+
 ### --== C# ==--
 
 # Shared Classes
@@ -108,8 +112,5 @@
 * [FleckProps](../wiki/FleckProps)
 * [#Utils](../wiki/Utils)
 
-***
 
 # [Patches](../wiki/Patches)
-
-***

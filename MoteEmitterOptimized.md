@@ -17,11 +17,10 @@ Vanilla vs flangoCore performance impact comparison:<br/>
     <mote>Mote_PsychicConditionCauserEffect</mote>
     <emissionInterval>300</emissionInterval>
     <soundOnEmission>Archonexus_Throb</soundOnEmission>
-    <!-- Optional. Default: false -->
     <updateInterval>60</updateInterval> <!-- Default: 60 -->
-    <isSkyfaller>false</isSkyfaller>
-    <hasCompPowerTrader>true</hasCompPowerTrader>
-    <hasCompInitiatable>false</hasCompInitiatable>
-    <hasCompSendSignalOnCountdown>false</hasCompSendSignalOnCountdown>
+    <isSkyfaller>false</isSkyfaller> <!-- Default: false -->
+    <hasCompPowerTrader>true</hasCompPowerTrader> <!-- Default: false -->
+    <hasCompInitiatable>false</hasCompInitiatable> <!-- Default: false -->
+    <hasCompSendSignalOnCountdown>false</hasCompSendSignalOnCountdown> <!-- Default: false -->
 </li>
 ```

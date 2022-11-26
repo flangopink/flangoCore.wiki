@@ -1,9 +1,7 @@
 # [Home](../wiki)
 * [Source](..)
 
-***
-### -= XML =-
-***
+### --== XML ==--
 
 # Abilities
 
@@ -103,9 +101,7 @@
 
 * [ItemProcessor Hoppers Dehardcoded](../wiki/ModExt_AcceptedHoppers)
 
-***
-### -= C# =-
-***
+### --== C# ==--
 
 # Shared Classes
 

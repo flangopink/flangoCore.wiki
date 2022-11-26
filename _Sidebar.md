@@ -65,7 +65,7 @@
   * [ModExt_ProjectileRandomEffect](../wiki/Projectile_RandomEffect#ModExt_ProjectileRandomEffect)
     * [Armor Penetration](../wiki/Projectile_RandomEffect#Armor-Penetration)
     * [Hediffs](../wiki/Projectile_RandomEffect#Hediffs)
-    * [Extra damage, etc](../wiki/Projectile_RandomEffect#Extra-damage)
+    * [Extra damage, set on fire, etc](../wiki/Projectile_RandomEffect#Extra-damage)
 
 ### Items
 

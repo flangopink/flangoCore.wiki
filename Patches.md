@@ -35,7 +35,7 @@ Deflects projectiles if a drafted pawn's equipped weapon has `ModExt_DeflectProj
 ***
 ## Patch_Thing_TakeDamage_Immunities
 
-Skip damage if CompDamageImmunities is present.
+Skip damage if `CompDamageImmunities` is present.
 ***
 ## Patch_Projectile_ImpactSomething_Dodge
 

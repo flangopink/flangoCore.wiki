@@ -1,6 +1,6 @@
 ## ×× Projectiles with random special effects ××
 
-These projectiles can have following effects:
+These projectiles can have following effects based on chance:
 * [Random Armor Penetration](../wiki/Projectile_RandomEffect#Armor-Penetration)
 * [Random Hediff](../wiki/Projectile_RandomEffect#Hediffs)
 * [Extra damage or set on fire](../wiki/Projectile_RandomEffect#Extra-Damage)

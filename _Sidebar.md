@@ -51,7 +51,7 @@
 * [#Verb_ShootBeamBurst](../wiki/Verb_ShootBeamBurst)
   * [#ModExt_BeamExtension](../wiki/Verb_ShootBeamBurst#ModExt_BeamExtension)
 
-* [#ModExt_ArmorShredding](../wiki/ModExt_ArmorShredding)
+* [ModExt_ArmorShredding](../wiki/ModExt_ArmorShredding)
 
 * [#ModExt_ExtraDamageToRace](../wiki/ModExt_ExtraDamageToRace)
 

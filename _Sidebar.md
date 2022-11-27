@@ -63,11 +63,11 @@
 - [#Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)
   - [#ModExt_ProjectileExplosiveShaped](../wiki/Projectile_ExplosiveShaped#ModExt_ProjectileExplosiveShaped)
 
-+ [Projectile_RandomEffect](../wiki/Projectile_RandomEffect)
-  + [ModExt_ProjectileRandomEffect](../wiki/Projectile_RandomEffect#ModExt_ProjectileRandomEffect)
-    + [Armor Penetration](../wiki/Projectile_RandomEffect#Armor-Penetration)
-    + [Hediffs](../wiki/Projectile_RandomEffect#Hediffs)
-    + [Extra damage, set on fire, etc](../wiki/Projectile_RandomEffect#Extra-damage)
++ [Projectile_RandomEffectBullet](../wiki/Projectile_RandomEffectBullet)
+  + [ModExt_ProjectileRandomEffect](../wiki/Projectile_RandomEffectBullet#ModExt_ProjectileRandomEffect)
+    + [Armor Penetration](../wiki/Projectile_RandomEffectBullet#Armor-Penetration)
+    + [Hediffs](../wiki/Projectile_RandomEffectBullet#Hediffs)
+    + [Extra damage, set on fire, etc](../wiki/Projectile_RandomEffectBullet#Extra-damage)
 
 ### Items
 

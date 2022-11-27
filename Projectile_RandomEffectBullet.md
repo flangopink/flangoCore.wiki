@@ -87,20 +87,16 @@ These projectiles can have following effects based on chance:
 <!--
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-    <Operation Class="PatchOperationSequence">
-        <operations>
-            <li Class="PatchOperationAdd">
-                <xpath>/Defs/ThingDef[defName="Test_Bullet_Extra"]/Extras/li[IgnoreShields="false"]</xpath>
-		<value>
-		    <affectedShields>
-		        <li>Apparel_DampeningBelt_Primitive</li>
-			<li>Apparel_DampeningBelt_Regular</li>
-			<li>Apparel_DampeningBelt_Advanced</li>
-			<li>Apparel_DampeningBelt_Glitterworld</li>
-		    </affectedShields>
-		</value>
-	    </li>
-	</operations>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Test_Bullet_Extra"]/Extras/li[IgnoreShields="false"]</xpath>
+	<value>
+	    <affectedShields>
+		<li>Apparel_DampeningBelt_Primitive</li>
+		<li>Apparel_DampeningBelt_Regular</li>
+		<li>Apparel_DampeningBelt_Advanced</li>
+	        <li>Apparel_DampeningBelt_Glitterworld</li>
+	    </affectedShields>
+	</value>
     </Operation>
 </Patch>
 -->

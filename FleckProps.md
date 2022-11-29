@@ -77,7 +77,11 @@ public static class FleckPropsExt
             solidTimeOverride = fleck.solidTimeOverride,
             velocityAngle = fleck.velocityAngle.RandomInRange,
             velocitySpeed = fleck.velocitySpeed.RandomInRange,
-            instanceColor = (fleck.color == null && cmin != null && cmax != null) ? new Color(Rand.Range(cmin.Value.r, cmax.Value.r), Rand.Range(cmin.Value.g, cmax.Value.g), Rand.Range(cmin.Value.b, cmax.Value.b)) : Color.white
+            instanceColor = (fleck.color == null && cmin != null && cmax != null) 
+                            ? new Color(Rand.Range(cmin.Value.r, cmax.Value.r), 
+                                        Rand.Range(cmin.Value.g, cmax.Value.g), 
+                                        Rand.Range(cmin.Value.b, cmax.Value.b)) 
+                            : Color.white
         };
     }
 }

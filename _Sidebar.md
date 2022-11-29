@@ -5,6 +5,8 @@
 
 ### --== XML ==--
 
+* [FleckProps](../wiki/FleckProps)
+
 # Abilities
 
 ### General

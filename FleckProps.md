@@ -9,7 +9,7 @@ Used by other classes to emit customizable flecks.
 <rotationRate>10</rotationRate>       <!-- [float] How fast a fleck rotates -->
 <velocityAngle>90</velocityAngle>     <!-- [FloatRange] Direction of a moving fleck, clockwise. 0 = Up. Can be used as a range (e.g. 0~360) -->
 <velocitySpeed>10</velocitySpeed>     <!-- [FloatRange] Speed of a moving fleck. Can be used as a range (e.g. 4~8) -->
-<ageTicksOverride>60</ageTicksOverride>   <!-- [int] Default: -1 -->
+<ageTicksOverride>60</ageTicksOverride>  <!-- [int] Default: -1 -->
 <solidTimeOverride>1</solidTimeOverride> <!-- [float?] Default: null -->
 <color>(200, 100, 200)</color> <!-- [Color?] Change the color of a fleck -->
 <colorMin>(0, 0, 0)</colorMin> <!-- [Color?] Minimum values for random colors -->

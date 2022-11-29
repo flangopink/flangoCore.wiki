@@ -44,6 +44,8 @@
 
 * [MoteEmitterOptimized](../wiki/MoteEmitterOptimized)
 
+* [Remote Explosive](../wiki/CompRemoteExplosive)
+
 # Equipment
 ### Weapons
 

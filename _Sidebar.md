@@ -44,6 +44,8 @@
 
 # Comps
 
+* [Decoy](../wiki/CompDecoy)
+
 * [MoteEmitterOptimized](../wiki/MoteEmitterOptimized)
 
 * [Remote Explosive](../wiki/CompRemoteExplosive)
@@ -63,6 +65,8 @@
 
 ### Projectiles
 * [#CompProjectileVFX](../wiki/CompProjectileVFX)
+
+* [Projectile_ThingSpawner](../wiki/Projectile_ThingSpawner)
 
 - [#Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)
   - [#ModExt_ProjectileExplosiveShaped](../wiki/Projectile_ExplosiveShaped#ModExt_ProjectileExplosiveShaped)

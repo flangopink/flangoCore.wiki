@@ -66,7 +66,8 @@
 ### Projectiles
 * [#CompProjectileVFX](../wiki/CompProjectileVFX)
 
-* [Projectile_ThingSpawner](../wiki/Projectile_ThingSpawner)
++ [Projectile_ThingSpawner](../wiki/Projectile_ThingSpawner)
+  + [ModExt_ProjectileThingSpawner](../wiki/ModExt_ProjectileThingSpawner)
 
 - [#Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)
   - [#ModExt_ProjectileExplosiveShaped](../wiki/Projectile_ExplosiveShaped#ModExt_ProjectileExplosiveShaped)

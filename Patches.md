@@ -43,8 +43,7 @@ Removes the projectile if a pawn's dodge stat gets rolled successfully.
 ***
 ## Patch_VerbProperties_AdjustedCooldown
 
-LAGGY. NEEDS REWORKING.
-Multiplies verb cooldown with Verb Cooldown Factor stat.
+Multiplies verb cooldown with Verb Cooldown Factor stat. Replaces `RangedCooldownFactor` from Biotech.
 ***
 ## Patch_Building_ItemProcessor_CheckTheHoppers
 

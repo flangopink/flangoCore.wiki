@@ -1,7 +1,8 @@
 ## ×× Verb Cooldown Factor ××
 
 A multiplier that changes the duration of weapon cooldown (pause after a shot/hit).
-Replaces `RangedCooldownFactor` from Biotech.
+
+Replaces `RangedCooldownFactor` from Biotech. Can be disabled in the settings.
 
 ***
 ## Type: Stat

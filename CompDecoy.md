@@ -7,6 +7,8 @@ Makes pawns hostile towards a thing with this comp, ignoring other targets.
 <sup>&lt;Throwable deployables — [Projectile_ThingSpawner](../wiki/Projectile_ThingSpawner)&gt;</sup>
 <br/>
 <sup>&lt;Rotating projectiles — [CompProjectileVFX](../wiki/CompProjectileVFX)&gt;</sup>
+<br/>
+<sup>&lt;Single-use throwables — [Verb_LaunchProjectileOneUse](../wiki/Verb_LaunchProjectileOneUse)&gt;</sup>
 
 ***
 ## Type: Comp

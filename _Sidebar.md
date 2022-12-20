@@ -48,6 +48,8 @@
 
 * [MoteEmitterOptimized](../wiki/MoteEmitterOptimized)
 
+* [Recolorable](../wiki/CompRecolorable)
+
 * [Remote Explosive](../wiki/CompRemoteExplosive)
 
 # Equipment

@@ -54,6 +54,7 @@
 
 # Equipment
 ### Weapons
+* [#Verb_LaunchProjectileOneUse](../wiki/Verb_LaunchProjectileOneUse)
 
 - [Verb_ShootShotgun](../wiki/Verb_ShootShotgun)
   - [ModExt_ShotgunSpread](../wiki/Verb_ShootShotgun#ModExt_ShotgunSpread)

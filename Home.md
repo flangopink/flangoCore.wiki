@@ -1,10 +1,18 @@
-# Welcome to the flangoCore wiki!
+<h1 align="center">🦩 Welcome to the flangoCore wiki! 🦩</h1>
 
-<img src="https://user-images.githubusercontent.com/48758448/193904903-573e6c1e-e9e1-4717-8f47-5832c2d2d6f4.png" height="217" width="384">
+<p align="center"><img src="https://user-images.githubusercontent.com/48758448/193904903-573e6c1e-e9e1-4717-8f47-5832c2d2d6f4.png" height="325" width="576"></p>
 
-Coming next: totally not copy-pasted description from VEF wiki! I'll change it later, maybe.
+## 🦩 About flangoCore:
 
-## How do I use the framework itself?
+WIP
+
+## ✨ Feature spotlight:
+
+WIP
+
+## 🔧 How to use it in your mod:
+
+WIP, enjoy copy pasted text from VEF
 
 First of all, you'll need to add the framework as a dependency. You do this by adding this to your mod's about.xml file:
 

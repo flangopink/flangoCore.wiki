@@ -1,4 +1,4 @@
-# [Home](../wiki)
+# 🦩 [Home](../wiki)
 * [Source](..)
 
 ***
@@ -7,7 +7,7 @@
 
 * [FleckProps](../wiki/FleckProps)
 
-# Abilities
+# 💡 Abilities
 
 ### General
 
@@ -31,18 +31,24 @@
     * [#CompAbilityEffect_Shoot](../wiki/EquipmentAbility#CompAbilityEffect_Shoot)
     * [#CompAbilityEffect_Dash](../wiki/EquipmentAbility#CompAbilityEffect_Dash)
 
-### Skill Trees
+# 🌳 Skill Trees
 
-* [#SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
-* [#SkillDef](../wiki/SkillTrees#SkillDef)
+### Defs
+  * [#SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
+  * [#SkillDef](../wiki/SkillTrees#SkillDef)
+### Comps
+  * [#CompSkillTreeGiver](../wiki/SkillTrees#CompSkillTreeGiver)
+  * [#CompSkillTreeXPGiver](../wiki/SkillTrees#CompSkillTreeXPGiver)
+  * [#HediffComp_XPOverTime](../wiki/SkillTrees#HediffComp_XPOverTime)
+  * [#CompAbilityEffect_GainXP](../wiki/SkillTrees#CompAbilityEffect_GainXP)
 
-# Buildings
+# 🏘 Buildings
 
 * [#Building_MassGrave](../wiki/Building_MassGrave)
 
 * [ModExt_FlickableTexture](../wiki/ModExt_FlickableTexture)
 
-# Comps
+# ⚙ Comps
 
 * [Decoy](../wiki/CompDecoy)
 
@@ -52,7 +58,7 @@
 
 * [Remote Explosive](../wiki/CompRemoteExplosive)
 
-# Equipment
+# 🔫 Equipment
 ### Weapons
 * [#Verb_LaunchProjectileOneUse](../wiki/Verb_LaunchProjectileOneUse)
 
@@ -85,7 +91,7 @@
 
 * [Custom Descriptions](../wiki/CustomDescriptions)
 
-# Hediffs
+# 🧪 Hediffs
 
 * [#HediffComp_Combos](../wiki/HediffComp_Combos)
 
@@ -101,17 +107,17 @@
 
 * [#HediffComp_VFX](../wiki/HediffComp_VFX)
 
-# Pawn behaviors
+# 🧍‍♂‍ Pawn behaviors
 
 * [Immunities](../wiki/Immunities)
 
-# Stats
+# 📊 Stats
 
 * [#RangedDodgeChance](../wiki/RangedDodgeChance)
 
 * [VerbCooldownFactor](../wiki/VerbCooldownFactor)
 
-# Vanilla Expanded
+# 🧔 Vanilla Expanded
 
 * [ItemProcessor Hoppers Dehardcoded](../wiki/ModExt_AcceptedHoppers)
 
@@ -119,11 +125,11 @@
 
 ### --== C# ==--
 
-# Shared Classes
+# 📂 Shared Classes
 
 * [FleckProps](../wiki/FleckProps)
 * [#Utils](../wiki/Utils)
 
 
-# [Patches](../wiki/Patches)
+# 🧬 [Patches](../wiki/Patches)
 ***

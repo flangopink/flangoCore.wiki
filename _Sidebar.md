@@ -58,7 +58,7 @@
 
 * [Remote Explosive](../wiki/CompRemoteExplosive)
 
-# 🔫 Equipment
+# 🏹 Equipment
 ### Weapons
 * [#Verb_LaunchProjectileOneUse](../wiki/Verb_LaunchProjectileOneUse)
 

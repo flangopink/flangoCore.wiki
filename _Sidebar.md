@@ -111,7 +111,7 @@
 
 * [CompDraftable](../wiki/CompDraftable)
 
-* [Immunities](../wiki/Immunities)
+* [Hediff/Damage Immunities](../wiki/Immunities)
 
 # 📊 Stats
 

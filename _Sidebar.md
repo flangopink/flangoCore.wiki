@@ -109,9 +109,9 @@
 
 # 🧍‍♂‍ Pawn behaviors
 
-* [CompDraftable](../wiki/CompDraftable)
+* [Damage/Hediff Immunities](../wiki/Immunities)
 
-* [Hediff/Damage Immunities](../wiki/Immunities)
+* [CompDraftable](../wiki/CompDraftable)
 
 # 📊 Stats
 

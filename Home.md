@@ -1,4 +1,4 @@
-<h1 align="center">🦩 Welcome to the flangoCore wiki! 🦩</h1>
+<h1 align="center">🦩 Welcome to flangoCore wiki! 🦩</h1>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/48758448/193904903-573e6c1e-e9e1-4717-8f47-5832c2d2d6f4.png" height="325" width="576"></p>
 

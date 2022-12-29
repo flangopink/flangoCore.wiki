@@ -11,7 +11,7 @@ WIP
 WIP
 
 * Skill trees
-* Equipment abilities
+* Equipment abilities and requirements
 * Draftable non-human pawns
 * Projectile VFX
 * Decoys

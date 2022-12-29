@@ -109,6 +109,8 @@
 
 # 🧍‍♂‍ Pawn behaviors
 
+* [CompDraftable](../wiki/CompDraftable)
+
 * [Immunities](../wiki/Immunities)
 
 # 📊 Stats

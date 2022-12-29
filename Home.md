@@ -10,6 +10,14 @@ WIP
 
 WIP
 
+* Skill trees
+* Equipment abilities
+* Draftable non-human pawns
+* Projectile VFX
+* Decoys
+* Hediff combos
+* ...
+
 ## 🔧 How to use it in your mod:
 
 WIP, enjoy copy pasted text from VEF

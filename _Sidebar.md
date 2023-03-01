@@ -11,7 +11,7 @@
 
 ### General
 
-* [#TransformThing](../wiki/TransformThing)
+* [Transform Thing 🟡](../wiki/TransformThing)
 
 ### Ability Givers
 

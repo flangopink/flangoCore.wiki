@@ -4,6 +4,7 @@ Adds a gizmo to items with this comp, which lets the user recolor an item using 
 
 It lists all ColorDefs and faction colors. To add more colors to the list, you must create your own ColorDefs or play with mods adding them.
 ***
+### Performance impact: 🟩 None <sub>(Colors are preloaded)</sub>
 ## Type: Comp
 ## XML Node: ThingDef/comps/li/`compClass`
 ***

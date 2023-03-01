@@ -113,6 +113,8 @@
 
 * [CompDraftable](../wiki/CompDraftable)
 
+* [Ignore Terrain Movement Penalty](../wiki/IgnoreTerrainMovementPenalty)
+
 # 📊 Stats
 
 * [#RangedDodgeChance](../wiki/RangedDodgeChance)

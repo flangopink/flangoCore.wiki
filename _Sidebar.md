@@ -140,7 +140,7 @@
 
 * [Damage/Hediff Immunities](../wiki/Immunities)
 
-* [Draftable](../wiki/CompDraftable)
+* [Draftable 🟡](../wiki/CompDraftable)
 
 * [Ignore Terrain Movement Penalty](../wiki/IgnoreTerrainMovementPenalty)
 

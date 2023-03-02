@@ -154,7 +154,7 @@
 
 # 🎲 Misc
 
-* [🚧Randomizer](../wiki/Randomizer)
+* [🚧Randomizer 🟡](../wiki/Randomizer)
 
 # 🧔 Vanilla Expanded
 

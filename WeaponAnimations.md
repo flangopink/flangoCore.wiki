@@ -11,7 +11,7 @@ Every `<li>` node (anim) in either `<warmupAnim>` or `<cooldownAnim>` overrides 
 
 Use `<startRot>` and `<endRot>` to change the weapon's rotation in an anim node and `<startOffset>` and `<endOffset>` to change the offset. 
 
-`<smooth>` is used to make the animation speed less linear ([SmoothStep on Wikipedia](https://en.wikipedia.org/wiki/Smoothstep)).
+Use `<pause>` to freeze the anim at its starting points and `<smooth>` to make the animation speed less linear ([SmoothStep on Wikipedia](https://en.wikipedia.org/wiki/Smoothstep)).
 
 ![image](https://user-images.githubusercontent.com/48758448/222419841-d69b9ff0-469e-4a80-bcea-b9e6a6d441eb.png)
 

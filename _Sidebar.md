@@ -132,7 +132,7 @@
 # 📂 Shared Classes
 
 * [FleckProps](../wiki/FleckProps)
-* [#Utils](../wiki/Utils)
+* [Utils](../wiki/Utils)
 
 
 # 🧬 [Patches](../wiki/Patches)

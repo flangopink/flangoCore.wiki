@@ -3,7 +3,8 @@
 
 🟡 - Works but has some TODOs. <br/>
 🟠 - Basic functionality implemented. <br/>
-🔴 - Unfinished or not working.
+🔴 - Not working properly. <br/>
+❓ - Not tested.
 
 ***
 
@@ -20,12 +21,12 @@
 ### Ability Givers
 
 * [#Ability Givers](../wiki/AbilityGivers)
-  * [#CompInitialAbilities](../wiki/AbilityGivers#CompInitialAbilities)
+  * [#CompInitialAbilities ❓](../wiki/AbilityGivers#CompInitialAbilities)
   * [#ModExt_AbilityGiver](../wiki/AbilityGivers#ModExt_AbilityGiver)
-  * [#HediffComp_AbilityGiver](../wiki/AbilityGivers#HediffComp_AbilityGiver)
+  * [#HediffComp_AbilityGiver ❓](../wiki/AbilityGivers#HediffComp_AbilityGiver)
 
 ### Equipment Abilities
-
+🟡 Should recode some stuff 🟡
 * [EquipmentAbility](../wiki/EquipmentAbility)
   * [#Verbs](../wiki/EquipmentAbility#Verbs)
     * [#Verb_ShootEquipment](../wiki/EquipmentAbility#Verb_ShootEquipment)
@@ -35,8 +36,8 @@
     * [#CompAbilityEffect_Shoot](../wiki/EquipmentAbility#CompAbilityEffect_Shoot)
     * [#CompAbilityEffect_Dash](../wiki/EquipmentAbility#CompAbilityEffect_Dash)
 
-# 🌳 Skill Trees
-
+# 🌳 Skill Trees 
+🟠 WIP, passive/work/kill XP gain not implemented 🟠
 ### Defs
   * [#SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
   * [#SkillDef](../wiki/SkillTrees#SkillDef)
@@ -48,7 +49,7 @@
 
 # 🏘 Buildings
 
-* [#Building_MassGrave](../wiki/Building_MassGrave)
+* [#Building_MassGrave ❓](../wiki/Building_MassGrave)
 
 * [ModExt_FlickableTexture](../wiki/ModExt_FlickableTexture)
 
@@ -56,7 +57,7 @@
 
 * [Decoy](../wiki/CompDecoy)
 
-* [MoteEmitterOptimized](../wiki/MoteEmitterOptimized)
+* [MoteEmitterOptimized 🟡](../wiki/MoteEmitterOptimized)
 
 * [Recolorable](../wiki/CompRecolorable)
 
@@ -69,17 +70,17 @@
 - [Verb_ShootShotgun](../wiki/Verb_ShootShotgun)
   - [ModExt_ShotgunSpread](../wiki/Verb_ShootShotgun#ModExt_ShotgunSpread)
 
-+ [#Verb_ShootBeamBurst](../wiki/Verb_ShootBeamBurst)
++ [#Verb_ShootBeamBurst 🟡](../wiki/Verb_ShootBeamBurst)
   + [#ModExt_BeamExtension](../wiki/Verb_ShootBeamBurst#ModExt_BeamExtension)
 
 * [ModExt_ArmorShredding](../wiki/ModExt_ArmorShredding)
 
-* [#ModExt_ExtraDamageToRace](../wiki/ModExt_ExtraDamageToRace)
+* [#ModExt_ExtraDamageToRace ❓](../wiki/ModExt_ExtraDamageToRace)
 
 ### Projectiles
-* [#CompProjectileVFX](../wiki/CompProjectileVFX)
+* [#CompProjectileVFX 🟡](../wiki/CompProjectileVFX)
 
-+ [Projectile_ThingSpawner](../wiki/Projectile_ThingSpawner)
++ [Projectile_ThingSpawner ❓](../wiki/Projectile_ThingSpawner)
   + [ModExt_ProjectileThingSpawner](../wiki/Projectile_ThingSpawner#ModExt_ProjectileThingSpawner)
 
 - [#Projectile_ExplosiveShaped](../wiki/Projectile_ExplosiveShaped)
@@ -97,19 +98,19 @@
 
 # 🧪 Hediffs
 
-* [#HediffComp_Combos](../wiki/HediffComp_Combos)
+* [#HediffComp_Combos 🔴](../wiki/HediffComp_Combos)
 
-* [#HediffComp_DamageOverTime](../wiki/HediffComp_DamageOverTime)
+* [#HediffComp_DamageOverTime ❓](../wiki/HediffComp_DamageOverTime)
 
-* [#HediffComp_HealOverTime](../wiki/HediffComp_HealOverTime)
+* [#HediffComp_HealOverTime ❓](../wiki/HediffComp_HealOverTime)
 
-* [#HediffComp_HediffOverTime](../wiki/HediffComp_HediffOverTime)
+* [#HediffComp_HediffOverTime ❓](../wiki/HediffComp_HediffOverTime)
 
 * [HediffComp_SeverityPerDayExtra](../wiki/HediffComp_SeverityPerDayExtra)
 
-* [#HediffComp_Stun](../wiki/HediffComp_Stun)
+* [#HediffComp_Stun 🔴](../wiki/HediffComp_Stun)
 
-* [#HediffComp_VFX](../wiki/HediffComp_VFX)
+* [#HediffComp_VFX 🟡](../wiki/HediffComp_VFX)
 
 # 🧍‍♂‍ Pawn behaviors
 
@@ -119,9 +120,11 @@
 
 * [Ignore Terrain Movement Penalty](../wiki/IgnoreTerrainMovementPenalty)
 
+* [#Projectile Deflection 🟠](../wiki/ProjectileDeflection)
+
 # 📊 Stats
 
-* [#RangedDodgeChance](../wiki/RangedDodgeChance)
+* [#RangedDodgeChance 🟡](../wiki/RangedDodgeChance)
 
 * [VerbCooldownFactor](../wiki/VerbCooldownFactor)
 

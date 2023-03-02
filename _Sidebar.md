@@ -65,7 +65,7 @@
 
 # ⚙ Comps
 
-* [🚧Animated Texture🔴](../wiki/CompAnimatedTexture)
+* [🚧Animated Texture 🔴](../wiki/CompAnimatedTexture)
 
 * [🚧Audio Source 🟡](../wiki/CompAudioSource)
 

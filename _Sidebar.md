@@ -44,9 +44,11 @@
 
 # 🌳 Skill Trees 
 🟠 WIP, passive/work/kill XP gain not implemented 🟠
+
+### [About Skill Trees](../wiki/SkillTrees)
 ### Defs
-  * [🚧SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
-  * [🚧SkillDef](../wiki/SkillTrees#SkillDef)
+  * [SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
+  * [SkillDef](../wiki/SkillTrees#SkillDef)
 ### Comps
   * [🚧Skill Tree Giver](../wiki/SkillTrees#CompSkillTreeGiver)
   * [🚧Skill Tree XP Giver](../wiki/SkillTrees#CompSkillTreeXPGiver)

@@ -17,8 +17,6 @@ Lets you create your own ability which can transform one type of thing (item or 
   <AbilityDef>
     <abilityClass>flangoCore.Ability_Transform</abilityClass>
 	
-    <iconPath>UI/TransformThing</iconPath>
-	
     <!-- Change these to your likings -->
     <defName>fc_TransformCreature</defName>
     <label>transform creature</label>
@@ -34,6 +32,7 @@ Lets you create your own ability which can transform one type of thing (item or 
     <showPsycastEffects>False</showPsycastEffects>
 	
     <!-- UI -->
+    <iconPath>UI/TransformThing</iconPath>
     <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
     <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
     <hotKey>Misc12</hotKey>

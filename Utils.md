@@ -1,4 +1,9 @@
 ## ×× Some useful methods and functions ××
+### Contents
+- [Explosions](#Explosions)
+- [Get X In Range](#Get-X-In-Range)
+- [HasComp](#HasComp)
+- [Misc](#Misc)
 ***
 # Explosions
 ### `ExplosionShape`

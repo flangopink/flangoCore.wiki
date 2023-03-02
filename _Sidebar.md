@@ -16,7 +16,7 @@
 
 * [🚧Toggleable Patch](../wiki/XMLToggleablePatch)
 
-* [🚧Random Patch](../wiki/XMLRandomPatch)
+* [🚧Random Patch ❓](../wiki/XMLRandomPatch)
 
 # 💡 Abilities
 

@@ -67,7 +67,7 @@
 
 * [🚧Animated Texture🔴](../wiki/CompAnimatedTexture)
 
-* [🚧Audio Source ❓](../wiki/CompAudioSource)
+* [🚧Audio Source 🟡](../wiki/CompAudioSource)
 
 * [Decoy](../wiki/CompDecoy)
 

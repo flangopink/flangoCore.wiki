@@ -81,7 +81,7 @@
 
 * [🚧Swap Object 🟡](../wiki/CompSwapObject)
 
-* [🚧Weapon Animations 🟡](../wiki/WeaponAnimations) (Not included)
+* [Weapon Animations 🟡](../wiki/WeaponAnimations) (Not included)
 
 # 🏹 Equipment
 ### General

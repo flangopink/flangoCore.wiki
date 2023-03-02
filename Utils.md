@@ -98,13 +98,13 @@ Returns a random `T` object from a dictionary based on weights.
 public static T RandomByWeight<T>(this Dictionary<T, float> dict)
 ```
 ***
-### HasThingsNearby(IntVec3, Map, float, List<ThingDef>, out List<Thing>)
+### `HasThingsNearby(IntVec3, Map, float, List<ThingDef>, out List<Thing>)`
 Checks if there are any of the things with given `thingDefs` present in a radius and `out` the resulting things.
 ```cs
 public static bool HasThingsNearby(IntVec3 pos, Map map, float radius, List<ThingDef> other, out List<Thing> result)
 ```
 ***
-### DrawThingOverlayRadius(IntVec3, ThingDef, float, List<Thing>, SimpleColor, Color?)
+### `DrawThingOverlayRadius(IntVec3, ThingDef, float, List<Thing>, SimpleColor, Color?)`
 Draws an overlay around a `thing` and connects lines from it to other `things` in a given list.
 
 Can be used with `HasThingsNearby(...)`.

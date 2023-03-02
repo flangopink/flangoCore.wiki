@@ -6,7 +6,7 @@ Adds your own custom animations to warmup/cooldown stages of weapons.
 ![preview 1](https://user-images.githubusercontent.com/48758448/222417310-74f957d4-02a1-47dd-ac65-f3f14df07546.gif)
 ![preview 2](https://user-images.githubusercontent.com/48758448/222417606-0e6421f3-b24a-4b63-be10-694f8cc2d764.gif)
 
-## Usage:
+## How does it work?
 Every `<li>` node (anim) in either `<warmupAnim>` or `<cooldownAnim>` is an animation with `<duration>` in ticks. The animation goes in the order of nodes in the list. 
 
 Use `<startRot>` and `<endRot>` to change the weapon's rotation in an anim node and `<startOffset>` and `<endOffset>` to change the offset. 

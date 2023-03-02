@@ -62,7 +62,7 @@ public static List<ThingDef> GetThingDefsInRange(IntVec3 cell, Map map, float ma
 ***
 # HasComp
 ### `HasComp(this List<CompProperties>, CompProperties)`
-Checks if a list of `CompProperties` (e.g. <comps> in ThingDef) has a given `CompProperties` class.
+Checks if a list of `CompProperties` (e.g. `<comps>` in `ThingDef`) has a given `CompProperties` class.
 ```cs
 public static bool HasComp(this List<CompProperties> defComps, CompProperties comp) => defComps.Contains(comp);
 ```

@@ -1,6 +1,10 @@
 # 🦩 [Home](../wiki)
 * [Source](..)
 
+🟡 - Works but has some TODOs. <br/>
+🟠 - Basic functionality implemented. <br/>
+🔴 - Unfinished or not working.
+
 ***
 
 ### --== XML ==--

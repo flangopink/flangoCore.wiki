@@ -14,6 +14,10 @@
 
 * [FleckProps](../wiki/FleckProps)
 
+* [🚧Toggleable Patch](../wiki/XMLToggleablePatch)
+
+* [🚧Random Patch](../wiki/XMLRandomPatch)
+
 # 💡 Abilities
 
 ### General
@@ -53,11 +57,21 @@
 
 * [🚧Building_MassGrave ❓](../wiki/Building_MassGrave)
 
+* [🚧Custom Drill 🟡](../wiki/CompCustomDrill)
+
 * [Flickable Texture](../wiki/ModExt_FlickableTexture)
+
+* [🚧Give Hediff Severity Extended](../wiki/CompGiveHediffSeverityExtended) (aka Autobong)
 
 # ⚙ Comps
 
+* [🚧Animated Texture🔴](../wiki/CompAnimatedTexture)
+
+* [🚧Audio Source ❓](../wiki/CompAudioSource)
+
 * [Decoy](../wiki/CompDecoy)
+
+* [🚧Fleck Emitters (Normal🔴 + Flickable🟡)](../wiki/CompFleckEmitter)
 
 * [MoteEmitterOptimized 🟡](../wiki/MoteEmitterOptimized)
 
@@ -65,12 +79,18 @@
 
 * [Remote Explosive](../wiki/CompRemoteExplosive)
 
+* [🚧Swap Object 🟡](../wiki/CompSwapObject)
+
+* [🚧Weapon Animations 🟡](../wiki/WeaponAnimations) (Not included)
+
 # 🏹 Equipment
 ### General
 
 * [Custom Descriptions](../wiki/CustomDescriptions)
 
 * [🚧Requirements](../wiki/ModExt_Requirements)
+
+* [🚧ThingWithComps_NoStyle](../wiki/ThingWithComps_NoStyle)
 
 ### Weapons
 * [🚧Verb_LaunchProjectileOneUse](../wiki/Verb_LaunchProjectileOneUse)
@@ -132,9 +152,17 @@
 
 * [Verb Cooldown Factor](../wiki/VerbCooldownFactor)
 
+# 🎲 Misc
+
+* [🚧Randomizer](../wiki/Randomizer)
+
 # 🧔 Vanilla Expanded
 
 * [ItemProcessor Hoppers Dehardcoded](../wiki/ModExt_AcceptedHoppers)
+
+# ✨ Debug (Dev Mode)
+
+* [Give Skill Tree](../wiki/DebugTools#GiveSkillTree)
 
 ***
 

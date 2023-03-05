@@ -14,9 +14,9 @@
 
 * [FleckProps](../wiki/FleckProps)
 
-* [🚧Toggleable Patch](../wiki/XMLToggleablePatch)
+* [Toggleable Patch](../wiki/XMLToggleablePatch)
 
-* [🚧Random Patch ❓](../wiki/XMLRandomPatch)
+* [Random Patch ❓](../wiki/XMLRandomPatch)
 
 # 💡 Abilities
 
@@ -92,7 +92,7 @@
 
 * [🚧Requirements](../wiki/ModExt_Requirements)
 
-* [🚧ThingWithComps_NoStyle](../wiki/ThingWithComps_NoStyle)
+* [ThingWithComps_NoStyle](../wiki/ThingWithComps_NoStyle)
 
 ### Weapons
 * [🚧Verb_LaunchProjectileOneUse](../wiki/Verb_LaunchProjectileOneUse)

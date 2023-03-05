@@ -4,6 +4,7 @@ A faster version of ThingWithComps without style checks.
 
 ***
 ### Performance impact: 🟩 Better than vanilla
+***
 ### Usage:
 ```xml
 <ThingDef>

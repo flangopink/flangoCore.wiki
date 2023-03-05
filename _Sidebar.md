@@ -90,7 +90,7 @@
 
 * [Custom Descriptions](../wiki/CustomDescriptions)
 
-* [🚧Requirements](../wiki/ModExt_Requirements)
+* [Requirements 🟡](../wiki/ModExt_Requirements)
 
 * [ThingWithComps_NoStyle](../wiki/ThingWithComps_NoStyle)
 

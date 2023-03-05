@@ -10,6 +10,7 @@ Makes a non-human pawn controllable by the player.
 ## XML Node: ThingDef/comps/li
 ***
 
+### Example:
 ```xml
 <comps>
   <li Class="flangoCore.CompProperties_Draftable">

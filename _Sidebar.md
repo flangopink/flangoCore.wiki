@@ -69,7 +69,7 @@
 
 * [🚧Animated Texture 🔴](../wiki/CompAnimatedTexture)
 
-* [🚧Audio Source 🟡](../wiki/CompAudioSource)
+* [Audio Source 🟡](../wiki/CompAudioSource)
 
 * [Decoy](../wiki/CompDecoy)
 
@@ -81,7 +81,7 @@
 
 * [Remote Explosive](../wiki/CompRemoteExplosive)
 
-* [🚧Swap Object 🟡](../wiki/CompSwapObject)
+* [Swap Object 🟡](../wiki/CompSwapObject)
 
 * [Weapon Animations 🟡](../wiki/WeaponAnimations) (Not included)
 

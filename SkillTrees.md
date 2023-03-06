@@ -2,8 +2,8 @@
 
 Skill trees!
 
-<img src=https://user-images.githubusercontent.com/48758448/223060330-52cf5e95-f841-4631-b405-34eb1faf456e.png width="600">
-<img src=https://user-images.githubusercontent.com/48758448/223070022-6c2d1445-c9ce-477d-9a7d-d48456ecacde.png width="600">
+![](https://user-images.githubusercontent.com/48758448/223060330-52cf5e95-f841-4631-b405-34eb1faf456e.png)
+![](https://user-images.githubusercontent.com/48758448/223070022-6c2d1445-c9ce-477d-9a7d-d48456ecacde.png)
 
 
 ***

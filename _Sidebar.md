@@ -53,7 +53,7 @@
   * [🚧Skill Tree Giver](../wiki/SkillTrees#CompSkillTreeGiver)
   * [🚧Skill Tree XP Giver](../wiki/SkillTrees#CompSkillTreeXPGiver)
   * [🚧XP Over Time](../wiki/SkillTrees#HediffComp_XPOverTime)
-  * [🚧Ability Effect: GainXP](../wiki/SkillTrees#CompAbilityEffect_GainXP)
+  * [🚧Ability Effect: GainXP](../wiki/SkillTrees#Gaining-XP:)
 
 # 🏘 Buildings
 

@@ -50,10 +50,10 @@
   * [SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
   * [SkillDef](../wiki/SkillTrees#SkillDef)
 ### Comps
-  * [🚧Skill Tree Giver](../wiki/SkillTrees#CompSkillTreeGiver)
-  * [🚧Skill Tree XP Giver](../wiki/SkillTrees#CompSkillTreeXPGiver)
-  * [🚧XP Over Time](../wiki/SkillTrees#HediffComp_XPOverTime)
-  * [🚧Ability Effect: GainXP](../wiki/SkillTrees#Gaining-XP:)
+  * [🚧Skill Tree Giver](../wiki/SkillTrees#Learning-skill-trees)
+  * [🚧Skill Tree XP Giver](../wiki/SkillTrees#Gaining-XP)
+  * [🚧XP Over Time](../wiki/SkillTrees#Gaining-XP)
+  * [🚧Ability Effect: GainXP](../wiki/SkillTrees#Gaining-XP)
 
 # 🏘 Buildings
 

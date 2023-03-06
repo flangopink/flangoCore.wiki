@@ -1,6 +1,6 @@
 ## ×× Animated weapons ××
 
-### ❗❗ Experimental. Not included in the release version. ❗❗
+### ❗❗ Experimental. Not included in the release version due to performance issues. ❗❗
 Adds your own custom animations to warmup/cooldown stages of weapons.
 
 ![preview 1](https://user-images.githubusercontent.com/48758448/222417310-74f957d4-02a1-47dd-ac65-f3f14df07546.gif)

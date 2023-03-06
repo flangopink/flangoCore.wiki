@@ -43,7 +43,7 @@
     * [🚧Ability Effect: Dash](../wiki/EquipmentAbility#CompAbilityEffect_Dash)
 
 # 🌳 Skill Trees 
-🟠 WIP, passive/work/kill XP gain not implemented 🟠
+🟠 WIP, work/kill XP gain not implemented 🟠
 
 ### [About Skill Trees](../wiki/SkillTrees)
 ### Defs

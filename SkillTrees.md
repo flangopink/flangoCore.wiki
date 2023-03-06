@@ -172,7 +172,7 @@ Stuff that appears in the skill tree UI. Grants abilities and/or hediffs to a pa
 ```xml
 <!--
     Note: SkillItemBase is just an example, it's not necessary to copy it over. 
-          Just make sure your ThingDef is a ThingWithComps and has the any of the comps. 
+          Just make sure your ThingDef is a ThingWithComps and has any of the comps. 
 -->
 
 <!-- Base -->

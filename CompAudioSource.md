@@ -8,9 +8,9 @@ https://user-images.githubusercontent.com/48758448/223166980-62302090-3b1a-407a-
 
 ***
 ### Performance impact: 🟩 Negligible
+***
 ## Type: Comp
 ## XML Node: ThingDef/comps/li
-***
 
 ### Example:
 ```xml

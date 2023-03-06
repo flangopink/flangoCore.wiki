@@ -1,15 +1,15 @@
 ## ×× RPG/XCOM-style skill trees ××
 
 ### Contents:
-* [About Skill Trees](../wiki/SkillTrees)
+* About Skill Trees
 * Defs
-  * [SkillTreeDef](../wiki/SkillTrees#SkillTreeDef)
-  * [SkillDef](../wiki/SkillTrees#SkillDef)
+  * [SkillTreeDef](#SkillTreeDef)
+  * [SkillDef](#SkillDef)
 * Comps
-  * [Skill Tree Giver](../wiki/SkillTrees#Learning-skill-trees)
-  * [Skill Tree XP Giver](../wiki/SkillTrees#Gaining-XP)
-  * [XP Over Time](../wiki/SkillTrees#Gaining-XP)
-  * [Ability Effect: GainXP](../wiki/SkillTrees#Gaining-XP)
+  * [Skill Tree Giver](#Learning-skill-trees)
+  * [Skill Tree XP Giver](#Gaining-XP)
+  * [XP Over Time](#Gaining-XP)
+  * [Ability Effect: GainXP](#Gaining-XP)
 
 Skill trees!
 

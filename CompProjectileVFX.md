@@ -1,6 +1,6 @@
 ## ×× Visual effects for your projectiles ××
 
-Allows you add some flecks and spins to your projectiles.
+Allows you to add some flecks and spins to your projectiles.
 
 ![preview](https://user-images.githubusercontent.com/48758448/234639462-c35a88f4-0bf6-4852-a0e9-22aea3afdc7e.gif)
 

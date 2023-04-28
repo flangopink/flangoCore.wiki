@@ -31,14 +31,12 @@ public class CompProjectileVFX : ThingComp
 
     public override void CompTick()
     {
-        if (!Props.flecks.NullOrEmpty())
+        if (Props.flecks.NullOrEmpty()) return;
+        foreach (FleckProps fleck in Props.flecks)
         {
-            foreach (FleckProps fleck in Props.flecks)
+            if (parent.Map != null && Find.TickManager.TicksGame % fleck.intervalTicks == 0) // Emit a fleck every X ticks
             {
-                if (parent.Map != null && Find.TickManager.TicksGame % fleck.intervalTicks == 0) // Emit a fleck every X ticks
-                {
-                    fleck.MakeFleck(parent.Map, parent.DrawPos);
-                }
+                fleck.MakeFleck(parent.Map, parent.DrawPos);
             }
         }
     }

@@ -108,7 +108,7 @@
 * [🚧Extra Damage to Race ❓](../wiki/ModExt_ExtraDamageToRace)
 
 ### Projectiles
-* [🚧Projectile VFX 🟡](../wiki/CompProjectileVFX)
+* [Projectile VFX 🟡](../wiki/CompProjectileVFX)
 
 + [🚧Projectile_ThingSpawner ❓](../wiki/Projectile_ThingSpawner)
   + [🚧ModExt_ProjectileThingSpawner](../wiki/Projectile_ThingSpawner#ModExt_ProjectileThingSpawner)
